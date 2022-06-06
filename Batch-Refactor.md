@@ -14,3 +14,4 @@ You can break up the original graph from the tutorial into two separate smaller 
 ![image](https://user-images.githubusercontent.com/49317353/172248422-c3bd2c32-0338-48e2-bc64-880b484317ff.png)  
 2. Graph2 (replaces "Dog" with "Cat")  
 ![image](https://user-images.githubusercontent.com/49317353/172248591-fde1fd48-74c3-439e-99de-0ee29af8d31a.png)
+Now running Batch Refactor on these two graphs will perform identical changes.

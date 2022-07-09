@@ -3,4 +3,4 @@
 Node that starts execution of a graph.
 
 ### Output Ports:
-* **Done** - executes all other ports.
+**Done** - executes all other ports.

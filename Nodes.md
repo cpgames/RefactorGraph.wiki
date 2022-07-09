@@ -1,7 +1,7 @@
 ## Start
-Node that starts execution of a graph.
+Node that starts execution of a _graph_.
 ### Input Ports:
-_None_
+*None*
 ### Output Ports:
 **Done** - execution exit.
 ***
@@ -10,9 +10,9 @@ _None_
 Enumerates all projects in solution.
 ### Input Ports:
 **Start** - execution entry.  
-**ProjectFilter** (_type: string_) - if specified, only projects with name matching this regex pattern will be returned. Leaving empty returns all projects.
+**ProjectFilter** (*type: string*) - if specified, only projects with name matching this regex pattern will be returned. Leaving empty returns all projects.
 ### Output Ports:
 **Done** - execution exit.  
 **Loop** - executes for each project found in solution.  
-**Project** (_type: Project_) - project found in solution.
+**Project** (*type: Project*) - project found in solution.
 ***

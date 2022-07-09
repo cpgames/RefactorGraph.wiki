@@ -1,5 +1,5 @@
 ## Start
-Node that starts execution of a _graph_.
+Node that starts execution of a graph.
 ### Input Ports:
 *None*
 ### Output Ports:

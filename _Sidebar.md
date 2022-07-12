@@ -28,7 +28,6 @@
 * [[Subtract]]
 #### Other
 * [[Bus]]
-* [[ConvertToString]]
 * [[Print]]
 * [[Start]]
 #### PartitionOperations
@@ -55,6 +54,7 @@
 * [[SetPartitionData]]
 * [[SwapPartitions]]
 #### StringOperations
+* [[ConvertToString]]
 * [[RegexMatchPresentInString]]
 * [[StringFormat]]
 * [[StringRemove]]

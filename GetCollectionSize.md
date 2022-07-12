@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/49317353/178187932-598cc5b3-dbc8-4467-a0f0-438293b788c9.png)
+![image](https://user-images.githubusercontent.com/49317353/178409960-45251687-30c6-427f-82fe-eba423dace4c.png)
 
 Gets number of items in collection.
 ***

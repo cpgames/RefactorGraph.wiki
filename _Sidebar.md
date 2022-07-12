@@ -24,7 +24,6 @@
 #### LogicOperations
 * [[Add]]
 * [[Compare]]
-* [[Equals]]
 * [[Multiply]]
 * [[Subtract]]
 #### Other
@@ -64,6 +63,8 @@
 * [[StringToUpperFirstCharacter]]
 * [[Substring]]
 #### Variables
+* [[BoolCollection]]
+* [[Bool]]
 * [[Document]]
 * [[IntCollection]]
 * [[Int]]

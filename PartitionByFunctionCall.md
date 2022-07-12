@@ -17,7 +17,6 @@ Partitions input **Partition** by all function calls. Furthermore function calls
 **FunctionCall** (*type: Partition*) - partitioned function call.  
 **FunctionName** (*type: Partition*) - name of the function.
 **Parameters** (*type: Partition*) - parameter block. *Note:* you will still need to partition parameter block with *PartitionByParameters* node to access individual parameters.
-
 ***
 ### Example:
 ![image](https://user-images.githubusercontent.com/49317353/178571042-1722a019-968b-45e2-8a69-897114d61ead.png)

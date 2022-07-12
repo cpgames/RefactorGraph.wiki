@@ -20,6 +20,7 @@ Partitions input **Partition** by all function calls. Furthermore function calls
 
 ***
 ### Example:
-![image](https://user-images.githubusercontent.com/49317353/178568442-b5934a81-c97d-426d-9782-5c045d4c4c21.png)
+![image](https://user-images.githubusercontent.com/49317353/178571042-1722a019-968b-45e2-8a69-897114d61ead.png)
+
 
 

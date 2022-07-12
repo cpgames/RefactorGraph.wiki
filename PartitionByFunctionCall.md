@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/49317353/178554465-11f06725-8492-49fe-8a23-8ba5590160a2.png)
+![image](https://user-images.githubusercontent.com/49317353/178569774-239f72b3-9c53-49cd-aae9-cf6dd144b538.png)
 
 Partitions input **Partition** by all function calls. Furthermore function calls will be partitioned by name and parameter blocks.
 

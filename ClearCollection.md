@@ -4,7 +4,7 @@ Removes all items from collection.
 ***
 ### Input Ports:
 **Start** - execution entry.  
-**ElementType** - collection element type.  
+**ElementType** - collection item type.  
 **Collection** - collection to clear.  
 ***
 ### Output Ports:

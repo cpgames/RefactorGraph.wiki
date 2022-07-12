@@ -8,8 +8,8 @@ Partitions input **Partition** by all function calls. Furthermore function calls
 ### Input Ports:
 **Start** - execution entry.  
 **Partition** (*type: Partition*) - input partition.  
-**FunctionNameFilter** (*type: regex string*) - only function calls with names matching this filter will be returned. If left empty, all functions will be returned.
-**ParameterNameFilter** (*type: regex string*) - only function calls with parameter block matching this filter will be returned. If left empty, all functions will be returned.
+**FunctionNameFilter** (*type: regex string*) - only function calls with names matching this filter will be returned. If left empty, all function calls will be returned.
+**ParameterNameFilter** (*type: regex string*) - only function calls with parameter block matching this filter will be returned. If left empty, all function calls will be returned.
 ***
 ### Output Ports:
 **Done** - execution exit.  

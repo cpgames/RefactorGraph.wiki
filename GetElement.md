@@ -4,7 +4,7 @@ Gets item in collection by index.
 ***
 ### Input Ports:
 **Start** - execution entry.  
-**ElementType** - collection element type.  
+**ElementType** - collection item type.  
 **Collection** - collection containing the item.  
 **Index** (*type: int*) - index of an item. Node will not execute if index is out of bounds of collection.
 ***

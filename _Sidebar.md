@@ -1,33 +1,4 @@
-### Nodes
-####  CollectionOperations
-* [[AppendToCollection]]
-* [[ClearCollection]]
-* [[ForEach]]
-* [[GetCollectionSize]]
-* [[GetElement]]
-* [[GetFirstElement]]
-* [[GetLastElement]]
-####  DTE
-* [[EnumerateDocumentsInProject]]
-* [[EnumerateDocumentsInSolution]]
-* [[EnumerateProjects]]
-* [[GetCurrentDocument]]
-* [[GetCurrentProject]]
-* [[GetDocumentName]]
-* [[GetDocumentPartition]]
-* [[GetProjectName]]
-#### LogicOperations
-* [[Add]]
-* [[Compare]]
-* [[Equals]]
-* [[Multiply]]
-* [[Subtract]]
-#### Other
-* [[Bus]]
-* [[ConvertToString]]
-* [[Print]]
-* [[Start]]
-#### PartitionOperations
+
 ### Getting Started
 * [[Opening RefactorGraph]]
 ### Nodegraph
@@ -111,6 +82,8 @@
 * [[StringToUpperFirstCharacter]]
 * [[Substring]]
 #### Variables
+* [[BoolCollection]]
+* [[Bool]]
 * [[Document]]
 * [[IntCollection]]
 * [[Int]]

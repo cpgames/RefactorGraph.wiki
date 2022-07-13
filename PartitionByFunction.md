@@ -11,7 +11,7 @@ Partitions input **Partition** by all functions. Furthermore functions will be p
 **ScopeFilter** (*public/private/protected/internal*) - only functions with scope matching this filter will be returned.  
 **ModifierFilter** (*static/abstract/virtual*) - only functions with modifier matching this filter will be returned.  
 **ReturnTypeFilter** (*type: regex string*) - only functions with return types matching this filter will be returned. If left empty, all functions will be returned.  
-**FunctionNameFilter** (*type: regex string*) - only functions with names matching this filter will be returned. If left empty, all functionss will be returned.  
+**FunctionNameFilter** (*type: regex string*) - only functions with names matching this filter will be returned. If left empty, all functions will be returned.  
 **ParameterNameFilter** (*type: regex string*) - only functions with parameter block matching this filter will be returned. If left empty, all functions will be returned.
 ***
 ### Output Ports:

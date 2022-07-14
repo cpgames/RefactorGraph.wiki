@@ -1,5 +1,3 @@
-Welcome to the RefactorGraph wiki!  
+Welcome to the RefactorGraph wiki! See Getting Started sidebar.
 
-This is a work in progress (so SAVE SAVE SAVE), and documentation and code are constantly updated. If you have any issues/suggestions, report them [here](https://github.com/cpgames/RefactorGraph/issues).  
-
-If you're new to this extension, I recommend starting with [Simple Replace Tutorial](https://github.com/cpgames/RefactorGraph/wiki/Simple-Replace-Tutorial)
+This is a work in progress and VS stability is not guaranteed (so make sure to save your work). Documentation and code are constantly updated. If you have any issues/suggestions, report them [here](https://github.com/cpgames/RefactorGraph/issues).  

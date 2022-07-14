@@ -65,11 +65,9 @@
 #### Variables
 * [[BoolCollection]]
 * [[Bool]]
-* [[Document]]
 * [[IntCollection]]
 * [[Int]]
 * [[PartitionCollection]]
 * [[Partition]]
-* [[Project]]
 * [[StringCollection]]
 * [[String]]

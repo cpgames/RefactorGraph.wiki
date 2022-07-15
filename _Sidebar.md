@@ -1,6 +1,6 @@
-
 ### Getting Started
 * [[Opening RefactorGraph]]
+* [[Debugging RefactorGraph]]
 ### Nodegraph
 * [[Creating new nodes]]
 * [[NodeGraph Keybindings]]

@@ -8,4 +8,4 @@ Gets previous partition.
 ***
 ### Output Ports:
 **Done** - execution exit.  
-**PreviousPartition** (*type: Partition*) - previous partition.
+**PreviousPartition** (*type: Partition*) - previous partition if not null, otherwise parent's previous partition.

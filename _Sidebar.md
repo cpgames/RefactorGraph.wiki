@@ -36,6 +36,7 @@
 * [[Start]]
 #### PartitionOperations
 * [[FindFirstPartitionInCollection]]
+* [[GetLeadingSpacing]]
 * [[GetNextPartition]]
 * [[GetPartitionData]]
 * [[GetPreviousPartition]]

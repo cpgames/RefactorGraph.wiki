@@ -48,6 +48,7 @@
 * [[PartitionByIfElse]]
 * [[PartitionByParameters]]
 * [[PartitionByRegexMatch]]
+* [[PartitionByReturn]]
 * [[PartitionByVariable]]
 * [[PartitionIsValid]]
 * [[RasterizePartition]]

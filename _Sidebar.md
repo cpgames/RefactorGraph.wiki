@@ -7,6 +7,7 @@
 * [[NodeGraph Keybindings]]
 ### Version Changes
 * [[1.25]]
+* [[1.26]]
 ### Nodes
 ####  CollectionOperations
 * [[AppendToCollection]]

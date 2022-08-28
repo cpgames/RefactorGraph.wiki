@@ -9,5 +9,5 @@ Gets leading new line followed by empty space before input partition. This is us
 ***
 ### Output Ports:
 **Done** - execution exit.  
-**Function** (*type: string*) - leading spacing including new line character.  
+**Spacing** (*type: string*) - leading spacing including new line character.  
 ***
